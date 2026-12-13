@@ -1,5 +1,7 @@
 <div align="center">
 
+<img width="1344" height="756" alt="Gemini_Generated_Image_h88i2xh88i2xh88i" src="https://github.com/user-attachments/assets/913cf81b-d66f-475a-af8b-616d6e081d17" />
+
 # ⚽ FootX
 **Live Football Intelligence Workspace** — *High-Precision White-Theme Match, Standings & Tactical Telemetry*
 
@@ -190,8 +192,4 @@ footx/
 
 ```
 
-```
-
-If you want to tune the directory tree to match the exact folder names already in your FootX workspace, share your current `src/` layout and I will align it line for line.
-
-```
+<img width="1344" height="756" alt="Gemini_Generated_Image_xzi867xzi867xzi8" src="https://github.com/user-attachments/assets/4490fe4d-ab5a-4d5e-bd8f-0cdd235eb98d" />
