@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import { Bookmark, CalendarDays, RefreshCw, Shield, Trophy, Users } from 'lucide-react';
+import { Bookmark, CalendarDays, Github, Linkedin, RefreshCw, Shield, Trophy, Users } from 'lucide-react';
 import type {
   Competition,
   MatchItem,
@@ -285,16 +285,21 @@ export default function App() {
       {/* 3-Zone Top Bar Contract */}
       <header className="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-8">
-          {/* Zone 1: Brand Wordmark */}
+          {/* Zone 1: Brand Logo */}
           <a
             href="#top"
             onClick={(e) => {
               e.preventDefault();
               setActiveTab('matches');
             }}
-            className="text-xl font-bold tracking-tight text-slate-900 whitespace-nowrap shrink-0"
+            aria-label="FootX Home"
+            className="flex items-center whitespace-nowrap shrink-0"
           >
-            Pitchline
+            <img
+              src="/assets/Logo-horizental.jpeg"
+              alt="FootX"
+              className="h-8 sm:h-9 w-auto object-contain mix-blend-multiply"
+            />
           </a>
 
           {/* Zone 2: Clean Single-Line Nav Links */}
@@ -460,6 +465,44 @@ export default function App() {
           />
         )}
       </main>
+
+      {/* Footer */}
+      <footer className="bg-white border-t border-slate-200 mt-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500">
+          <div className="flex items-center gap-2.5">
+            <img
+              src="/assets/Logo-horizental.jpeg"
+              alt="FootX"
+              className="h-5 w-auto object-contain mix-blend-multiply"
+            />
+            <span aria-hidden="true">·</span>
+            <span>
+              Built by <span className="font-medium text-slate-800">Zribi Oussama</span>
+            </span>
+          </div>
+
+          <div className="flex items-center gap-5">
+            <a
+              href="https://github.com/zroussama/FootX.git"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 font-medium text-slate-600 hover:text-[#4568DC] transition-colors"
+            >
+              <Github className="w-3.5 h-3.5" />
+              <span>GitHub</span>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/zroussama"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1.5 font-medium text-slate-600 hover:text-[#4568DC] transition-colors"
+            >
+              <Linkedin className="w-3.5 h-3.5" />
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+      </footer>
 
       {/* Mobile Bottom Navigation Bar */}
       <nav
